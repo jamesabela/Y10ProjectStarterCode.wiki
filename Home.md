@@ -33,3 +33,7 @@ So if you want to shuffle the ARQ list you would use: `random.shuffle(ARQ)`
 
 
 See the code at: [Processes Starter Code](https://github.com/jamesabela/Y10ProjectStarterCode/blob/master/orderedlists.py)
+
+## Random
+To make a fun game you are going to need the random module. Learn more about it at:
+[Random Tutorial](http://pythonchallenges.weebly.com/random.html)

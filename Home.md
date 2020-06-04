@@ -3,7 +3,7 @@
 To get you started with making your Python Revision games, I have included 2 sets of lists.
 
 ## Glossary
-The first set of  data is a glossary. It includes both the keywords and the meanings.  Its easy enough to sync two lists. Here is an example
+The first set of  data is a glossary. It includes both the keywords and the meanings.  It's easy enough to sync two lists. Here is an example
 
     My_list1 = ["Fish","bread","pen"]
     My_list2 = ["Chips","butter","paper"]
